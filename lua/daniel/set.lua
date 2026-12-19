@@ -35,6 +35,7 @@ vim.g.mapleader = " "
 vim.g.maplocalleader = ","
 
 vim.opt.showmode = false
+vim.opt.clipboard = "unnamedplus"
 
 -- This is to make sure that Copilot's default Tab key to accept suggestions is disabled
 vim.g.copilot_no_tab_map = true

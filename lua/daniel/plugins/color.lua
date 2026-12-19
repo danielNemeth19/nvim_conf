@@ -39,25 +39,3 @@ return {
     vim.api.nvim_set_hl(0, "NormalFloat", { bg = "none" })
   end
 }
--- return {
--- "folke/tokyonight.nvim",
--- priority = 1000,
--- init = function ()
--- vim.cmd.colorscheme('tokyonight-night')
--- end
--- }
--- return {
--- 'rose-pine/neovim',
--- name = 'rose-pine',
--- lazy = false,
--- priority = 1000,
--- opts = {
--- styles = {
--- transparency = true,
--- },
--- },
--- config = function(_, opts)
--- require('rose-pine').setup(opts)
--- vim.cmd('colorscheme rose-pine')
--- end
--- }

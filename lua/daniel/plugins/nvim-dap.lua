@@ -64,7 +64,26 @@ return {
 
       -- Go
       require("dap-go").setup()
-      
+
+      -- Lua
+      dap.adapters.lua = {
+        type = 'server',
+        port = 8086,
+        executable = {
+          command = 'lua-debug-adapter',
+          args = { '--host', "127.0.0.1", "--port", "8086" }
+        }
+      }
+
+      dap.configurations.lua = {
+        {
+          type = "lua",
+          name = "Debug Current File",
+          request = "launch",
+          program = "${file}"
+        }
+      }
+
       -- JS, TS
       dap.adapters["pwa-node"] = {
         type = "server",
